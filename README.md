@@ -1,5 +1,5 @@
 <a href="https://nawar-altibi.github.io">
-  <img src="images/readme/stage.webp" alt="The homepage: “Apps that read both ways.” beside a phone showing the apps" width="100%">
+  <img src="images/readme/stage.webp" alt="The homepage: a hand spins the phone, then each app opens in its own colours while a pigeon comments from the top of the screen" width="100%">
 </a>
 
 # nawar-altibi.github.io
@@ -8,15 +8,22 @@ My portfolio, live at **[nawar-altibi.github.io](https://nawar-altibi.github.io)
 
 I build mobile apps in Arabic and English, so the site works like one: press the button and the whole page turns around, from left-to-right to right-to-left.
 
-| Scroll, and the phone opens each app in its own colours | Press, and the page turns to Arabic |
-| :---: | :---: |
-| <img src="images/readme/qeyadah.webp" alt="Qeyadah on the stage, with a road drawn behind the phone"> | <img src="images/readme/arabic.webp" alt="The Arabic homepage"> |
+| Press, and the page turns to Arabic | Boxes that expire first jump the queue | A shop that isn’t open yet |
+| :---: | :---: | :---: |
+| <img src="images/readme/arabic.webp" alt="The Arabic homepage, with the phone on the left and the words on the right"> | <img src="images/readme/shelf.webp" alt="The hospital inventory card: medicine boxes with faces on a conveyor belt, beside the Anees card"> | <img src="images/readme/shop.webp" alt="The Muntaji panel, drawn as a shop front with an awning and a sign that says it is not on the stores yet"> |
+
+## Things to try
+
+- **Spin the phone.** It has a back and an edge. Tap an icon and that app takes over the page.
+- **Poke the pigeon.** It has opinions about every app.
+- **Come back at night.** The sky on the phone follows the time in Damascus.
+- **Throw the tool names around.** They always come back.
+- **Get lost.** [This page doesn’t exist](https://nawar-altibi.github.io/nowhere), and someone is already there with a map.
 
 ## What is inside
 
-- **A phone with real apps on it.** Tap an icon, or scroll. The clock shows the time in Damascus.
-- **Six case studies**, each with my role, the hard part, and what I would improve next.
+- **Seven case studies**, each with my role, the hard part, and what I would improve next.
 - **Two languages** with the same care: both typefaces were drawn for Arabic and Latin together.
-- **Motion that knows when to stop.** With “reduce motion” on, nothing loops.
+- **Motion that knows when to stop.** Scenes play only while you look at them, and with “reduce motion” on, nothing loops.
 
 Built with Next.js, Tailwind CSS and Framer Motion. This repository holds the built site that GitHub Pages serves.
